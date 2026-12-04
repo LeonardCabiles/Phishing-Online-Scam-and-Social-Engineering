@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" role="img" aria-label="Link anatomy diagram">
+<rect width="680" height="190" fill="#ffffff"/>
+<rect x="284" y="36" width="264" height="42" fill="#ffd23f"/>
+<g font-family="Consolas, Menlo, 'Courier New', monospace" font-size="22" fill="#455a70">
+<text x="20" y="66">https://</text>
+<text x="126" y="66">ewallet.com.</text>
+<text x="284" y="66" font-weight="700" fill="#12243a">verify-login.example</text>
+<text x="548" y="66">/login</text>
+</g>
+<g stroke-width="4"><path d="M126 92H280" stroke="#455a70"/><path d="M284 92H548" stroke="#b3261e"/><path d="M548 92H627" stroke="#455a70"/></g>
+<g font-family="Atkinson Hyperlegible, Arial, sans-serif" font-size="16" fill="#12243a">
+<text x="126" y="126">Only a subdomain.</text><text x="126" y="148">Not the owner.</text>
+<text x="284" y="126" font-weight="700" fill="#b3261e">The real domain.</text><text x="284" y="148">Who owns the site.</text>
+<text x="548" y="126">Page path.</text>
+</g>
+</svg>
